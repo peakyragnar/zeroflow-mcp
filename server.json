@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.peakyragnar/zeroflow",
+  "title": "Zeroflow",
+  "description": "Read-only market data for Zero L1 and Open ATLAS: funding, open interest, and collateral flows.",
+  "repository": {
+    "url": "https://github.com/peakyragnar/zeroflow-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://zeroflow.dev/",
+  "version": "1.0.0",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/peakyragnar/zeroflow-mcp/main/logo.png",
+      "sizes": ["400x400"],
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.zeroflow.dev/mcp",
+      "headers": [
+        {
+          "name": "X-Api-Key",
+          "description": "Zeroflow API key from https://zeroflow.dev/console#connect. Required for market data.",
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
